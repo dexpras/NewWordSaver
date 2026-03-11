@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NewWords Saver</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">Vocabulary</p>
+        <h1>Saved words</h1>
+      </div>
+      <span id="count" class="count">0</span>
+    </header>
+
+    <section class="controls">
+      <button id="exportBtn" type="button">Export .txt</button>
+      <button id="clearBtn" type="button" class="ghost">Clear all</button>
+    </section>
+
+    <p id="hint" class="hint">Select a single word on any page, then right-click and save it.</p>
+    <ul id="wordList" class="word-list"></ul>
+  </main>
+
+  <template id="wordItemTemplate">
+    <li class="word-item">
+      <div>
+        <p class="word"></p>
+        <p class="definition"></p>
+        <p class="meta"></p>
+      </div>
+      <button type="button" class="remove-btn">Remove</button>
+    </li>
+  </template>
+
+  <script src="popup.js"></script>
+</body>
+</html>
